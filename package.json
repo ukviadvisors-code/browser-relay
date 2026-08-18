@@ -1,5 +1,5 @@
 {
-  "name": "browser-relay",
+  "name": "proxy-relay",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
